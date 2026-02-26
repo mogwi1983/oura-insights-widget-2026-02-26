@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0f172a;
+  --foreground: #f1f5f9;
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --accent-navy: #1e3a5f;
+  --accent-slate: #475569;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
